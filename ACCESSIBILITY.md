@@ -14,7 +14,7 @@ conformance claim. Adapted from the
 
 ## What it shows people
 
-- **Documentation:** `README.md`, `AGENTS.md` (also linked as `CLAUDE.md`), this file,
+- **Documentation:** `README.md`, `CHANGELOG.md`, `AGENTS.md` (also linked as `CLAUDE.md`), this file,
   and the crate documentation in `src/lib.rs`. People read Markdown on GitHub or in an
   editor, and may read generated crate documentation through rustdoc.
 - **Runtime output:** none yet. This repository is a scaffold: `src/lib.rs` contains
